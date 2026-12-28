@@ -259,14 +259,10 @@ experiments you use. RED is the original RTSS 2023 paper; MERIS is its extended 
   url       = {https://doi.org/10.1109/RTSS59052.2023.00027}
 }
 
-@misc{li2026meris,
-  author        = {Zexin Li and Tao Ren and Johnathan Liu and Xiaoxi He and Cong Liu},
-  title         = {{MERIS}: Adaptive Real-Time Scheduling of Refined Inference {DAGs} in Dynamic Robotic Environments},
-  year          = {2026},
-  eprint        = {2605.24044},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
-  doi           = {10.48550/arXiv.2605.24044},
-  url           = {https://arxiv.org/abs/2605.24044}
+@article{li2026meris,
+  title={MERIS: Adaptive Real-Time Scheduling of Refined Inference DAGs in Dynamic Robotic Environments},
+  author={Li, Zexin and Ren, Tao and Liu, Johnathan and He, Xiaoxi and Liu, Cong},
+  journal={arXiv preprint arXiv:2605.24044},
+  year={2026}
 }
 ```
