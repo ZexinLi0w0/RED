@@ -233,7 +233,7 @@ Further documentation:
 ## References and citation
 
 If you use this repository in your research, please cite the paper corresponding to the methods and
-experiments you use. RED is the original RTSS 2023 paper; MERIS is its extended work, available as a
+experiments you use. RED is the original RTSS 2023 paper; MERIS is its extended work accepted by TECS, available as a
 2026 arXiv preprint. Please cite both when your work builds on both versions.
 
 1. **RED.** Zexin Li, Tao Ren, Xiaoxi He, and Cong Liu.
